@@ -1,0 +1,73 @@
+acquirer,acq_ticker,target,target_ticker,year,value,termination_date,announced_date,reason
+Lockheed Martin,LMT,Aerojet Rocketdyne,AJRD,2020.0,4.4B,2022-02-13,2020-12-20,Blocked by FTC due to competition concerns
+AT&T,T,T-Mobile USA,TMUS,2011.0,39B,2011-12-19,2011-03-20,DOJ antitrust lawsuit and FCC opposition
+GE,GE,Honeywell,HON,2000.0,45B,2001-10-03,2000-10-22,Blocked by EU antitrust regulators
+Pfizer,PFE,Allergan,AGN,2015.0,160B,2016-04-06,2015-11-23,US Treasury tax inversion crackdown
+Broadcom,AVGO,Qualcomm,QCOM,2017.0,117B,2018-03-14,2017-11-06,Blocked by Trump on national security grounds
+Aetna,AET,Humana,HUM,2015.0,37B,2017-02-14,2015-07-03,Blocked by federal judge for antitrust reasons
+Enel,ENLAY,Endesa,ELE.MC,2007.0,43B,2007-04-03,2007-03-26,Withdrawn after E.ON outbid
+Pilgrim's Pride,PPC,Hillshire Brands,HSH,2014.0,6.4B,2014-06-09,2014-05-27,Lost to Tyson's higher bid
+Comcast,CMCSA,Fox,FOX,2018.0,65B,2018-07-19,2018-06-13,Disney outbid and regulatory pressures
+IBM,IBM,Sun Microsystems,JAVA,2009.0,7B,2009-04-05,2009-03-18,Disagreement over price
+Deutsche Telekom,DTEGY,Iliad,ILD.PA,2014.0,15B,2014-10-13,2014-07-31,Rejected by DT board
+First Horizon,FHN,TD Bank,TD,2022.0,13.4B,2023-05-04,2022-02-28,Regulatory approval delays
+Kroger,KR,Albertsons,ACI,2022.0,24.6B,2024-12-11,2022-10-14,FTC and state AG lawsuits
+Yahoo,YHOO,Microsoft,MSFT,2008.0,44.6B,2008-02-11,2008-02-01,Rejected by Yahoo board
+BHP Billiton,BHP,Rio Tinto,RIO,2008.0,147B,2008-11-25,2008-11-08,"Falling commodity prices, regulator pushback"
+Sprint,S,T-Mobile,TMUS,2018.0,32B,2020-04-01,2018-04-29,DOJ and FCC opposition
+Xerox,XRX,HP Inc.,HPQ,2019.0,35B,2020-03-31,2019-11-05,"COVID-19 uncertainty, HP resistance"
+Comcast,CMCSA,Time Warner Cable,TWX,2014.0,≈45B,2015-04-24,2014-02-13,Withdrew after DOJ antitrust lawsuit threat
+Halliburton,HAL,Baker Hughes,BKR,2014.0,≈34.6B,2016-05-01,2014-11-17,Abandoned after U.S. DOJ sued to block merger
+BHP Billiton,BHP,PotashCorp,POT,2010.0,40B,2010-11-14,2010-08-18,Scrapped offer after investor/regulatory resistance
+Roche,RHHBY,Illumina,ILMN,2012.0,6B,2012-04-18,2012-01-25,Board rejected hostile bid as undervaluing the company
+Staples,SPLS,Office Depot,ODP,2016.0,6B,2016-05-16,2015-02-04,"Terminated after FTC injunction, paid breakup fee"
+Illumina,ILMN,Pacific Biosciences,PACB,2018.0,1.2B,2020-01-02,2018-11-01,FTC antitrust opposition
+Pfizer,PFE,AstraZeneca,AZN,2014.0,116.0B,2014-05-26,2014-01-05,Rejected by AZN board
+AbbVie,ABBV,Shire,SHPG,2014.0,54.0B,2014-10-20,2014-07-18,U.S. tax inversion law change
+GlobalWafers,6488.TW,Siltronic,WAF.DE,2020.0,4.3B,2022-02-01,2020-12-09,German regulatory block
+Intel,INTC,Tower Semiconductor,TSEM,2022.0,5.4B,2023-08-16,2022-02-15,Failed Chinese regulatory approval
+DirecTV,T,Dish Network,DISH,2024.0,9.8B,2024-11-22,2024-09-30,Antitrust concerns (repeated attempts)
+Visa,V,Plaid,Private,2020.0,5.3B,2021-01-12,2020-01-13,DOJ antitrust suit
+Aon,AON,Willis Towers Watson,WTW,2020.0,30.0B,2021-07-26,2020-03-09,DOJ filed antitrust lawsuit
+Zoom,ZM,Five9,FIVN,2021.0,14.7B,2021-09-30,2021-07-18,CFIUS concerns; shareholder rejection
+Qualcomm,QCOM,NXP Semiconductors,NXPI,2016.0,44.0B,2018-07-26,2016-10-27,Chinese regulators failed to approve
+Salesforce,CRM,Twitter,Private,2016.0,20.0B,2016-10-14,2016-10-01,Salesforce board & PR concerns
+Kraft Heinz,KHC,Unilever,UL,2017.0,143.0B,2017-02-19,2017-02-17,Bid rejected as undervaluing Unilever
+Thermo Fisher,TMO,Qiagen,QGEN,2020.0,11.5B,2020-08-13,2020-03-03,Shareholders rejected revised offer
+Microsoft,MSFT,TikTok,Bytedance,2020.0,20.0B,2020-09-13,2020-08-02,ByteDance chose Oracle/Walmart JV
+Amazon,AMZN,iRobot,IRBT,2022.0,1.7B,2024-01-29,2022-08-02,Blocked by EU competition regulators
+American Home Products,AHP,Warner-Lambert,WLA,1999.0,75.0B,2000-04-01,1999-11-04,Regulatory conflict; Pfizer intervened
+News Corp,NWSA,BSkyB,BSY,2010.0,10.0B,2011-07-13,2010-06-15,Phone-hacking scandal; UK blocked deal
+Sears,SEE.HM,Kmart,KMRT,2004.0,11.0B,2005-03-24,2024-11-17,Strategy failed; lack of reinvestment
+Baidu,BIDU,YY Live,YY,2020.0,3.6B,2024-01-01,2020-11-16,Regulatory concerns
+Spotify,SPOT,Soundcloud,Private,2016.0,N/A,2016-12-08,2016-09-28,Deal never finalized
+Chevron,CVX,Anadarko Petroleum,APC,2019.0,34.0B,2019-05-09,2019-04-12,Outbid by Occidental Petroleum
+Monsanto,MON,Syngenta,SYT,2015.0,45.0B,2015-08-26,2015-04-30,Syngenta rejected offer citing undervaluation and regulatory uncertainty
+SoftBank,SFTBY,WeWork,now WEWKQ,2019.0,3.0B,2020-04-02,2019-10-22,"Deals condition unmet (regulatory approvals, China JV delays, etc)"
+FujiFilm,FUJIY,Xerox,XRX,2018.0,6.1B,2018-05-13,2018-01-31,Audited financials not provided; accounting issues; shareholder opposition
+LeEco,Chinese Firm,Vizio,VZIO,2016.0,2.0B,2017-04-10,2016-07-26,Deal collapsed due to Chinese government restrictions on outbound investments
+Valeant Pharmaceuticals,VRX - BHC,Allergan,AGN,2014.0,53.0B,2024-11-17,2014-04-22,Hostile bid rejected by Allergan 
+Akorn,AKRXQ,Fresenius Medical Care,FME,2017.0,4.3B,2018-04-22,2017-04-24,Deal terminated by Fresenius over accounting irregularities and discolsure concerns at Akorn
+JetBlue,JBLU,Spirit Airlines,SAVE - delisted,2022.0,3.8B,2024-03-04,2022-02-07,Deal blocked by U.S. judge due to antitrust concerns
+Anthem Inc. (ANTM),ANTM,Cigna Corp. (Cl),Cl,2015.0,54200000000,2017-02-14,2015-07-24,DOJ antitrust suit blocked the acquitision - Cigna terminated the agreement
+BHP Billion,BHP,Anglo American (AAL.L),AAL.L,2024.0,49000000000,2024-05-29,2024-05-22,Target refused to extend deadline & concerns over deal structure
+Rogers Corporation,ROG,DuPont,DD,2021.0,5.2B,2022-11-01,2021-11-02,Unable to secure timely approval from Chinese regulators.
+Shanghai DZH (DZH),DZH,Xiangcai Securities (NEEQ→A-share),600095.SS,2014.0,1460000000,2016-03-08,2014-08-01,CSRC investigation into disclosure violations led to termination en.wikipedia.org
+Toronto-Dominion Bank (TD.TO - TSX),TD,First Horizon (FHN) (NASDAQ),FHN,2022.0,13400000000,2023-05-04,2022-02-28,Mutual termination over regulatory uncertainty in Canada and US (td.com)
+BHP Billiton (BHP.L - LSE),BHP,Potash Corporation (POT.TO - TSX),POT,2010.0,40000000000,2010-10-13,2010-08-16,Bid rejected due to valuation and regulatory concerns (bloomberg.com)
+Barclays PLC (BARC.L - LSE),BCS,ABN AMRO (ABN.AS - Euronext),ABN.AS,2007.0,91000000000,2007-10-05,2007-04-23,Deal called off due to market turmoil and valuation disagreements (bbc.com)
+Willis Towers Watson (WTW.L - LSE),WTW,Aon plc (AON - NYSE),AON,2020.0,30000000000,2021-07-26,2020-03-09,Deal terminated due to regulatory pushback from EU and US (reuters.com)
+Banco BPM (BIT: BPM),BAMI.MI,UniCredit (BIT: CRDI),UCG.MI,2024.0,17000000000,2025-07-22,2024-11-25,Blocked by chinese antitrust regulators
+Publicis Groupe (EPA:PUB),PUB.PA,Ominicom Group (NYSE:OMC),OMC,2013.0,35000000000,2014-05-08,2013-07-28,"Governance conflict, cultural clash, tax complexity"
+Unocal Corp. (UCL),UCL,CNOOC Ltd. (China),0883.HK,2005.0,18500000000,2005-08-02,2005-06-22,US political opposition and national security
+Seven & i Holdings (3382.T),SVNDY,Alimentation Couche-Tard Inc. (ATD.TO),ATD.TO,2024.0,46000000000,2025-07-16,2024-08-10,Resistance from founding family; lack of engagement; strategic opposition
+Opera Software (OPRA),OPRA,Qihoo 360 (QIHU) - until mid 2016,QIHU,2016.0,1200000000,2016-07-18,2016-02-10,Regulatory concerns and shareholder opposition blocked the deal
+Inseego (INSG),INSG,TCL Industries (China),TCLHF,2016.0,50000000,2017-06-05,2016-09-21,CFIUS delays and regulatory uncertainty
+Sourcefire (FIRE),FIRE,Check Point Software Technologies (CHKP - NASDAQ),CHKP,2005.0,225000000,2006-03-23,2005-10-05,Security concerns over intrusion detection tech
+China National Offshore Oil Corp (CNOOC),0883.HK,Unocal Corp (UCL)(US),UCL,2005.0,18500000000,2005-08-02,2005-06-23,U.S. Government national security block
+Coherent (COHR),COHR,Lmentum Holdings (LITE),LITE,2021.0,6600000000,2021-03-25,2021-01-19,Coherent accepted a higher competing bid from another company
+LyondellBaseball Industries (LYB),LYB,Reliance Industries (RIL),RIL,2009.0,14500000000,2010-03-15,2009-11-21,LyondellBasell's board rejected the offer - saying that their company was superior
+Embrare S.A. (EMBR3),ERJ,Boeing Co (BA),BA,2018.0,4200000000,2020-04-24,2018-07-05,Covid - 19 pandemic n due diligence
+Illumina,ILMN,Roche Holding AG,ROG,2012.0,6.8B,2012-04-18,2012-01-27,Hostile offer rejected by board/shareholde
+Adobe,ADBE,Figma,,,20B,2023-12-18,2022-09-15,Antitrust pressure from DOJ and EU regulators
+NVIDIA,NVDA,Arm Holdings,,,40B,2022-02-08,2020-09-13,"Regulatory hurdles in UK, US, and EU"
